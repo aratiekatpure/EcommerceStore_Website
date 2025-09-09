@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "title": "50% Off on Electronics",
+    "description": "Get the best deals on top electronics brands!",
+    "price": "$199.99",
+    "image": "https://images.unsplash.com/photo-1593344484962-796055d4a3a4"
+  },
+  {
+    "id": 2,
+    "title": "Buy 1 Get 1 Free - Fashion",
+    "description": "Trendy styles at unbeatable prices.",
+    "price": "$49.99",
+    "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d"
+  },
+  {
+    "id": 3,
+    "title": "Supermarket Mega Sale",
+    "description": "Discounts on groceries and daily essentials.",
+    "price": "$9.99",
+    "image": "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace"
+  }
+]
