@@ -1,22 +1,13 @@
-import './globals.css';
-import type { Metadata } from 'next';
-import { Inter } from 'next/font/google';
-
-// Optimize font loading with fallback
-const inter = Inter({
-  subsets: ['latin'],
-  display: 'swap',
-  preload: true,
-  fallback: ['system-ui', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'Arial', 'sans-serif'],
-  adjustFontFallback: true,
-  weight: ['400', '500', '600', '700'],
-});
+import type { Metadata } from "next";
+import "./globals.css";
+import { Navbar } from "@/components/Navbar";
+import { Footer } from "@/components/Footer";
+import { Toaster } from "@/components/ui/sonner";
 
 export const metadata: Metadata = {
-  title: 'ModernStore - Premium Shopping Experience',
-  description: 'Discover our curated collection of premium products designed to enhance your lifestyle',
-  viewport: 'width=device-width, initial-scale=1',
-  themeColor: '#ffffff',
+  title: "ModernStore — Premium Shopping",
+  description: "Curated premium products for modern living",
+  icons: { icon: "/favicon.ico" },
 };
 
 export default function RootLayout({
@@ -26,7 +17,12 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <body className={inter.className}>{children}</body>
+      <body className="min-h-screen flex flex-col">
+        <Navbar />
+        <main className="flex-1">{children}</main>
+        <Footer />
+        <Toaster richColors position="bottom-center" />
+      </body>
     </html>
   );
 }

@@ -1,37 +1,32 @@
-import { Navbar } from '@/components/Navbar';
-import { Footer } from '@/components/Footer';
-
 export default function AboutPage() {
   return (
-    <div className="flex min-h-screen flex-col">
-      <Navbar />
-      <main className="flex-1 container py-8">
-        <h1 className="text-3xl font-bold mb-6">About Us</h1>
-        <div className="prose max-w-none">
-          <p className="text-lg mb-4">
-            Welcome to ModernStore, your premier destination for quality products and exceptional shopping experiences.
-          </p>
-          <h2 className="text-2xl font-semibold mt-8 mb-4">Our Story</h2>
-          <p className="mb-4">
-            Founded with a vision to revolutionize online shopping, ModernStore has grown to become a trusted marketplace
-            for discerning customers who value quality, style, and convenience.
-          </p>
-          <h2 className="text-2xl font-semibold mt-8 mb-4">Our Mission</h2>
-          <p className="mb-4">
-            We strive to provide our customers with carefully curated products that enhance their lifestyle while
-            maintaining the highest standards of quality and customer service.
-          </p>
-          <h2 className="text-2xl font-semibold mt-8 mb-4">Our Values</h2>
-          <ul className="list-disc pl-6 mb-4 space-y-2">
-            <li>Quality Excellence</li>
-            <li>Customer Satisfaction</li>
-            <li>Innovation</li>
-            <li>Sustainability</li>
-            <li>Integrity</li>
-          </ul>
-        </div>
-      </main>
-      <Footer />
+    <div className="container mx-auto px-4 py-16 max-w-3xl">
+      <div className="section-badge mb-4">ABOUT US</div>
+      <h1
+        className="font-display font-extrabold text-5xl mb-6"
+        style={{ color: "#f0ebff" }}
+      >
+        Our Story
+      </h1>
+      <div
+        className="text-sm leading-relaxed space-y-4"
+        style={{ color: "#9d8fc4" }}
+      >
+        <p>
+          ModernStore was founded in 2020 with a simple mission: to curate the
+          world&apos;s finest products and make them accessible to everyone who
+          values quality and design.
+        </p>
+        <p>
+          We believe that the objects we surround ourselves with should be
+          beautiful, functional, and built to last. Every product in our catalog
+          is hand-selected by our team of experts.
+        </p>
+        <p>
+          From cutting-edge electronics to timeless fashion pieces and home
+          essentials, we bring you the best of modern design — all in one place.
+        </p>
+      </div>
     </div>
   );
 }
